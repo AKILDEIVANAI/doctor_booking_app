@@ -16,7 +16,7 @@ Patients can't read the table (Row Level Security). They can only call two datab
 
 1. Create a project at supabase.com.
 2. In the Supabase dashboard, open **SQL Editor**, paste the contents of `supabase/migrations/0001_bookings.sql`, and run it.
-3. In **Project Settings → API**, copy the Project URL and the `anon` public key.
+3. In **Project Settings → API**, copy the Project URL and the publishable key (`sb_publishable_…`).
 4. Copy `.env.example` to `.env.local` and fill in both values. Never commit `.env.local`.
 5. Run it:
 
@@ -32,7 +32,7 @@ Patients can't read the table (Row Level Security). They can only call two datab
 
 ## Deploy to Vercel
 
-Import the GitHub repo in Vercel, add `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+Import the GitHub repo in Vercel, add `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`
 under **Settings → Environment Variables**, and deploy.
 
 ## Checks
